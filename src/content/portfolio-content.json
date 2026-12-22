@@ -22,6 +22,18 @@
     },
     "experience": [
       {
+        "period": "Sep 2026 — Mar 2027",
+        "role": "Full-Stack Developer Intern",
+        "company": "PT G-TEKT Indonesia Manufacturing",
+        "location": "Karawang, West Java",
+        "description": "Developing modules for the company's internal digital transformation platform, a NestJS and Next.js monorepo used across departments.",
+        "details": [
+          "Built the Internal Audit module with my supervisor using NestJS, Next.js, Prisma, and PostgreSQL, from workflow and database design to production, replacing Excel- and paper-based audits.",
+          "Designed a multi-stage approval workflow for audit findings and supported users on site during a live five-day internal audit.",
+          "Delivered 60+ merged pull requests, checking each one against written coding standards."
+        ]
+      },
+      {
         "period": "Sep — Dec 2025",
         "role": "Back End Developer",
         "company": "Indarchi Architect Team — PT INDARCHI VASTU BUANA",
@@ -154,6 +166,18 @@
       "aboutDetail": "Saya senang menerjemahkan kebutuhan yang jelas menjadi perangkat lunak yang dapat diandalkan. Pengalaman saya mencakup Laravel, React, Node.js, Google Cloud, dan integrasi machine learning, dengan fokus praktis pada clean code, kolaborasi terstruktur, dan solusi yang mudah dipelihara."
     },
     "experience": [
+      {
+        "period": "Sep 2026 — Mar 2027",
+        "role": "Full-Stack Developer (Magang)",
+        "company": "PT G-TEKT Indonesia Manufacturing",
+        "location": "Karawang, Jawa Barat",
+        "description": "Mengembangkan modul untuk platform digital transformation internal perusahaan, monorepo NestJS dan Next.js yang dipakai lintas departemen.",
+        "details": [
+          "Membangun modul Internal Audit bersama atasan dengan NestJS, Next.js, Prisma, dan PostgreSQL, dari desain alur dan database sampai production, menggantikan audit berbasis Excel dan kertas.",
+          "Merancang alur approval bertahap untuk temuan audit dan mendampingi pengguna di lokasi selama lima hari audit internal.",
+          "Menyelesaikan 60+ pull request yang di-merge, masing-masing dicek terhadap standar coding tertulis."
+        ]
+      },
       {
         "period": "Sep — Des 2025",
         "role": "Back End Developer",
