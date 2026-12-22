@@ -22,6 +22,12 @@ export function ProjectsSection() {
               <h3>{project.title}</h3>
               <p>{project.description}</p>
               <div className="project-tools">{project.stack.map((tool) => <span key={tool}>{tool}</span>)}</div>
+              {project.details.length > 0 && (
+                <details className="project-highlights">
+                  <summary><Icon name="arrow" size={16} /> Key highlights</summary>
+                  <ul>{project.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
+                </details>
+              )}
               {project.repoUrl && (
                 <a className="project-link" href={project.repoUrl} target="_blank" rel="noreferrer" aria-label={"View repository: " + project.title}>View repository <Icon name="arrow" size={15} /></a>
               )}

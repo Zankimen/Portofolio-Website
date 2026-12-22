@@ -1564,6 +1564,53 @@ ul {
   font-size: 0.61rem;
 }
 
+.project-highlights {
+  margin-top: 14px;
+}
+
+.project-highlights summary {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--accent-bright);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.project-highlights summary::-webkit-details-marker {
+  display: none;
+}
+
+.project-highlights summary:focus-visible {
+  border-radius: 6px;
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 2px;
+}
+
+.project-highlights summary svg {
+  transform: rotate(90deg);
+  transition: transform 300ms var(--ease);
+}
+
+.project-highlights[open] summary svg {
+  transform: rotate(-90deg);
+}
+
+.project-highlights ul {
+  display: grid;
+  gap: 8px;
+  margin: 6px 0 0;
+  padding-left: 18px;
+  color: var(--text-soft);
+  font-size: 0.8rem;
+  line-height: 1.6;
+  list-style: disc;
+}
+
 .project-link {
   display: inline-flex;
   min-height: 40px;
