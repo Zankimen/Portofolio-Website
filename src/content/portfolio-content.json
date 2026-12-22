@@ -64,12 +64,12 @@
       {
         "title": "Languages & Frameworks",
         "description": "Core technologies for web applications and backend services",
-        "items": ["PHP", "Laravel", "JavaScript", "Node.js", "Hapi.js", "React", "Inertia.js", "Python"]
+        "items": ["TypeScript", "JavaScript", "NestJS", "Next.js", "React", "Node.js", "PHP", "Laravel", "Inertia.js", "Hapi.js", "Python"]
       },
       {
         "title": "Cloud & Databases",
         "description": "Cloud deployment and relational application data storage",
-        "items": ["Google Cloud Platform", "MySQL", "PostgreSQL"]
+        "items": ["PostgreSQL", "MySQL", "Prisma", "Google Cloud Platform"]
       },
       {
         "title": "AI & Machine Learning",
@@ -221,12 +221,12 @@
       {
         "title": "Bahasa & Framework",
         "description": "Teknologi utama untuk aplikasi web dan layanan back-end",
-        "items": ["PHP", "Laravel", "JavaScript", "Node.js", "Hapi.js", "React", "Inertia.js", "Python"]
+        "items": ["TypeScript", "JavaScript", "NestJS", "Next.js", "React", "Node.js", "PHP", "Laravel", "Inertia.js", "Hapi.js", "Python"]
       },
       {
         "title": "Cloud & Database",
         "description": "Deployment cloud dan penyimpanan data relasional aplikasi",
-        "items": ["Google Cloud Platform", "MySQL", "PostgreSQL"]
+        "items": ["PostgreSQL", "MySQL", "Prisma", "Google Cloud Platform"]
       },
       {
         "title": "AI & Machine Learning",
