@@ -33,6 +33,7 @@ export const metadata: Metadata = {
     siteName: "Muhammad Daffa' Ayyasy",
     type: "website",
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
