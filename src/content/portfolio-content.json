@@ -26,6 +26,7 @@
         "role": "Full-Stack Developer Intern",
         "company": "PT G-TEKT Indonesia Manufacturing",
         "location": "Karawang, West Java",
+        "logo": "/images/gtekt-logo.png",
         "description": "Developing modules for the company's internal digital transformation platform, a NestJS and Next.js monorepo used across departments.",
         "details": [
           "Built the Internal Audit module with my supervisor using NestJS, Next.js, Prisma, and PostgreSQL, from workflow and database design to production, replacing Excel- and paper-based audits.",
@@ -183,6 +184,7 @@
         "role": "Full-Stack Developer (Magang)",
         "company": "PT G-TEKT Indonesia Manufacturing",
         "location": "Karawang, Jawa Barat",
+        "logo": "/images/gtekt-logo.png",
         "description": "Mengembangkan modul untuk platform digital transformation internal perusahaan, monorepo NestJS dan Next.js yang dipakai lintas departemen.",
         "details": [
           "Membangun modul Internal Audit bersama atasan dengan NestJS, Next.js, Prisma, dan PostgreSQL, dari desain alur dan database sampai production, menggantikan audit berbasis Excel dan kertas.",
