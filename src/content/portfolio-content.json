@@ -26,6 +26,7 @@
         "role": "Back End Developer",
         "company": "Indarchi Architect Team — PT INDARCHI VASTU BUANA",
         "location": "Klaten, Central Java",
+        "logo": "/images/indarchi-logo.png",
         "description": "Built worker-management capabilities for a modular Laravel project-management system with a React and Inertia.js frontend.",
         "details": [
           "Developed CRUD workflows, worker-to-project assignments, and project-specific worker roles and positions.",
@@ -38,6 +39,7 @@
         "role": "Back-End Cohort — Capstone Project HealLink",
         "company": "Bangkit Academy led by Google, Tokopedia, Gojek & Traveloka",
         "location": "Remote",
+        "logo": "/images/bangkit-logo.jpg",
         "description": "Contributed to the backend of a health-prediction application in a cross-functional team spanning backend, machine learning, and mobile development.",
         "details": [
           "Built RESTful registration and login APIs with bcrypt-based password protection.",
@@ -156,6 +158,7 @@
         "role": "Back End Developer",
         "company": "Indarchi Architect Team —  PT INDARCHI VASTU BUANA",
         "location": "Klaten, Jawa Tengah",
+        "logo": "/images/indarchi-logo.png",
         "description": "Mengembangkan fitur manajemen pekerja untuk sistem manajemen proyek modular berbasis Laravel dengan frontend React dan Inertia.js.",
         "details": [
           "Membangun alur CRUD, penugasan pekerja ke proyek, serta pengelolaan role dan posisi pekerja pada setiap proyek.",
@@ -168,6 +171,7 @@
         "role": "Back-End Cohort — Capstone Project HealLink",
         "company": "Bangkit Academy led by Google, Tokopedia, Gojek & Traveloka",
         "location": "Remote",
+        "logo": "/images/bangkit-logo.jpg",
         "description": "Berkontribusi pada back-end aplikasi prediksi kesehatan dalam tim lintas fungsi yang mencakup back-end, machine learning, dan mobile development.",
         "details": [
           "Membangun RESTful API untuk registrasi dan login dengan perlindungan password menggunakan bcrypt.",

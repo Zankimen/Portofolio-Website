@@ -34,6 +34,7 @@ export type ExperienceItem = {
   location: string;
   description: string;
   details: string[];
+  logo?: string;
 };
 
 export type SkillGroup = {
