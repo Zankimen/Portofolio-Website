@@ -6,7 +6,8 @@ export function Footer() {
       <div className="footer-inner">
         <p>© 2026 <strong>{profile.name}</strong></p>
         <div>
-          <a href={profile.resumeIdUrl} target="_blank" rel="noreferrer">CV Indonesia</a>
+          <a href={profile.resumeUrl} target="_blank" rel="noreferrer">CV English</a>
+          <a href={profile.resumeIdUrl} target="_blank" rel="noreferrer" hrefLang="id">CV Indonesia</a>
           <span>|</span>
           {socialLinks.map((social, index) => (
             <span key={social.label}>
