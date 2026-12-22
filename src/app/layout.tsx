@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { siteUrl } from "@/content/portfolio";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -18,7 +19,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://daffaayyasy.online"),
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Muhammad Daffa' Ayyasy — Software Engineer",
     template: "%s — Muhammad Daffa' Ayyasy",
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Muhammad Daffa' Ayyasy — Software Engineer",
     description: "Experience, projects, and technical skills in full-stack web development, backend engineering, and applied AI/ML.",
-    url: "https://daffaayyasy.online",
+    url: siteUrl,
     siteName: "Muhammad Daffa' Ayyasy",
     type: "website",
   },

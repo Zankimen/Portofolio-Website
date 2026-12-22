@@ -87,6 +87,7 @@ export type PortfolioContent = {
   id: PortfolioLocaleContent;
 };
 
+export const siteUrl = "https://www.daffaayyasy.online";
 export const portfolioContent = rawContent as PortfolioContent;
 export const socialLinks = portfolioContent.shared.socialLinks;
 export const navigation = [
