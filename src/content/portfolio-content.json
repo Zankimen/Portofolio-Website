@@ -79,6 +79,7 @@
         "stack": ["Python", "PyTorch", "Transformers", "T5", "BART", "Optuna"],
         "repoUrl": "https://github.com/Zankimen/abstractive-film-review-summarization",
         "previewImage": "/images/thesis-uns-logo.png",
+        "previewStyle": "logo",
         "details": [
           "Designed preprocessing and dataset-validation scripts that group five reviews, enforce helpfulness criteria, and produce balanced sentiment splits.",
           "Implemented fine-tuning experiments for google-t5/t5-base and a facebook/bart-base baseline across combined and sentiment-separated scenarios.",
@@ -211,6 +212,7 @@
         "stack": ["Python", "PyTorch", "Transformers", "T5", "BART", "Optuna"],
         "repoUrl": "https://github.com/Zankimen/abstractive-film-review-summarization",
         "previewImage": "/images/thesis-uns-logo.png",
+        "previewStyle": "logo",
         "details": [
           "Merancang script preprocessing dan validasi dataset untuk mengelompokkan lima ulasan, menerapkan kriteria helpfulness, dan menghasilkan split sentimen yang seimbang.",
           "Mengimplementasikan eksperimen fine-tuning google-t5/t5-base dan baseline facebook/bart-base pada skenario gabungan serta pemisahan sentimen.",

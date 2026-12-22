@@ -49,9 +49,10 @@ export type Project = {
   type: string;
   description: string;
   stack: string[];
-  repoUrl: string;
+  repoUrl?: string;
   details: string[];
   previewImage?: string;
+  previewStyle?: "logo";
 };
 
 export type ResumeEntry = {

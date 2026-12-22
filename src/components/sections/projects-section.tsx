@@ -9,14 +9,16 @@ export function ProjectsSection() {
       <div className="projects-grid">
         {projects.map((project, index) => (
           <article className="project-card" key={project.number}>
-            <div className={"project-preview preview-" + (index + 1)}>
+            <div className={"project-preview preview-" + (index + 1) + (project.previewStyle === "logo" ? " preview-logo" : "")}>
               <div className="project-preview-dots"><i /><i /><i /></div>
               {project.previewImage ? (
-                <Image src={project.previewImage} alt={project.title + " preview"} fill sizes="(max-width: 680px) 100vw, 33vw" className="project-preview-image" />
+                <Image src={project.previewImage} alt={project.title + " preview"} fill sizes="(max-width: 680px) 100vw, 50vw" className="project-preview-image" />
               ) : (
                 <div className="preview-content"><span>{project.number}</span><strong>{project.title.split(" ").slice(0, 2).join(" ")}</strong></div>
               )}
-              <div className="project-overlay"><a href={project.repoUrl} target="_blank" rel="noreferrer">View repository <Icon name="arrow" size={15} /></a></div>
+              {project.repoUrl && (
+                <div className="project-overlay"><a href={project.repoUrl} target="_blank" rel="noreferrer">View repository <Icon name="arrow" size={15} /></a></div>
+              )}
             </div>
             <div className="project-card-body">
               <span className="project-type">{project.type}</span>
