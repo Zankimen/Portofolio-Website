@@ -85,6 +85,18 @@
     "projects": [
       {
         "number": "01",
+        "title": "Internal Audit Management System",
+        "type": "Internship · Private Repository",
+        "description": "Contributed to a full-stack module that manages internal audits for IATF 16949, ISO 14001, and ISO 45001: audit planning, clause-based checklists with evidence, findings raised from audit results, multi-stage approval with per-item returns, email reminders, and Excel reports. It replaced a process run on Excel, paper, and manual signatures.",
+        "stack": ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "Zod"],
+        "details": [
+          "Designed the business workflow and database with my supervisor and the audit team, then built the planning, checklist, approval, and summary features.",
+          "Migrated historical audit archives into the system after rehearsing the release on a copy of the production database.",
+          "Wrote business-rule unit tests, including regression cases taken from real production issues."
+        ]
+      },
+      {
+        "number": "02",
         "title": "Abstractive Film Review Summarization",
         "type": "Thesis · NLP",
         "description": "Built a reproducible NLP experimentation pipeline for film-review summarization: review preprocessing, five-review block construction, sentiment-balanced train/validation/test splits, fine-tuning T5-Base, and a BART-Base baseline. Hyperparameters are tuned with Optuna TPE and outputs are evaluated with ROUGE and METEOR.",
@@ -99,7 +111,7 @@
         ]
       },
       {
-        "number": "02",
+        "number": "03",
         "title": "BookIt Event Ticketing Platform",
         "type": "Project · Full-Stack Web Application",
         "description": "Contributed to a full-stack event ticketing platform with customer and organizer flows: authentication, event discovery and search, event and ticket-type management, image upload, transactional ticket ordering, Midtrans payment integration, QR ticket generation and verification, and organizer reports.",
@@ -113,7 +125,7 @@
         ]
       },
       {
-        "number": "03",
+        "number": "04",
         "title": "Teman Klinik Medicine Recommendation System",
         "type": "Project · Semantic Web",
         "description": "Enhanced a Flask medicine-recommendation application backed by Apache Jena Fuseki and SPARQL. The system matches symptoms to medicines, filters recommendations by patient conditions and allergies, offers herbal alternatives, and warns users about high-urgency symptoms through an ontology-based knowledge graph.",
@@ -230,6 +242,18 @@
     "projects": [
       {
         "number": "01",
+        "title": "Sistem Manajemen Internal Audit",
+        "type": "Magang · Repositori Privat",
+        "description": "Berkontribusi pada modul full-stack untuk mengelola audit internal IATF 16949, ISO 14001, dan ISO 45001: perencanaan audit, checklist per klausul beserta bukti, temuan dari hasil audit, approval bertahap dengan pengembalian per item, pengingat email, dan laporan Excel. Modul ini menggantikan proses berbasis Excel, kertas, dan tanda tangan manual.",
+        "stack": ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "Zod"],
+        "details": [
+          "Merancang alur bisnis dan database bersama atasan dan tim audit, lalu membangun fitur perencanaan, checklist, approval, dan ringkasan.",
+          "Memindahkan arsip audit lama ke sistem setelah gladi rilis di salinan database production.",
+          "Menulis unit test aturan bisnis, termasuk kasus regresi dari masalah nyata di production."
+        ]
+      },
+      {
+        "number": "02",
         "title": "Peringkasan Abstraktif Ulasan Film",
         "type": "Skripsi · NLP",
         "description": "Membangun pipeline eksperimen NLP yang reproducible untuk peringkasan ulasan film: preprocessing ulasan, penyusunan blok lima ulasan, pembagian data train/validation/test yang seimbang berdasarkan sentimen, fine-tuning T5-Base, dan baseline BART-Base. Hyperparameter dioptimalkan dengan Optuna TPE dan hasil dievaluasi menggunakan ROUGE serta METEOR.",
@@ -244,7 +268,7 @@
         ]
       },
       {
-        "number": "02",
+        "number": "03",
         "title": "BookIt Event Ticketing Platform",
         "type": "Project · Aplikasi Web Full-Stack",
         "description": "Berkontribusi pada platform ticketing event full-stack dengan alur customer dan organizer: autentikasi, pencarian event, pengelolaan event dan tipe tiket, unggah gambar, pemesanan tiket transaksional, integrasi pembayaran Midtrans, pembuatan dan verifikasi tiket QR, serta laporan organizer.",
@@ -258,7 +282,7 @@
         ]
       },
       {
-        "number": "03",
+        "number": "04",
         "title": "Sistem Rekomendasi Obat Teman Klinik",
         "type": "Project · Semantic Web",
         "description": "Mengembangkan dan menyempurnakan aplikasi rekomendasi obat berbasis Flask dengan Apache Jena Fuseki dan SPARQL. Sistem mencocokkan gejala dengan obat, menyaring rekomendasi berdasarkan kondisi pasien dan alergi, menawarkan alternatif herbal, serta memberikan peringatan untuk gejala dengan tingkat urgensi tinggi melalui knowledge graph berbasis ontologi.",
