@@ -16,8 +16,8 @@
       "availability": "Intern at G-TEKT until March 2027",
       "email": "mayyas.md4@gmail.com",
       "phone": "+62 821-3450-1114",
-      "focus": "Full-stack web, backend, and applied AI",
-      "summary": "Software Engineer and Informatics graduate building full-stack web applications with NestJS, Next.js, and PostgreSQL. Currently developing internal systems at an automotive parts manufacturer, with earlier backend experience in Laravel and Node.js. Interested in backend engineering, cloud, and AI.",
+      "focus": "Full-stack development, data analysis, and applied AI",
+      "summary": "Software Engineer and Informatics graduate building full-stack applications with NestJS, Next.js, and PostgreSQL. Currently developing internal systems at an automotive parts manufacturer, with earlier experience in Laravel and Node.js. Interested in data analysis, cloud, and AI.",
       "aboutDetail": "I enjoy turning clear requirements into reliable software. My experience spans NestJS, Next.js, Laravel, Google Cloud, and machine learning integrations, with a practical focus on clean code, structured collaboration, and solutions that are easy to maintain."
     },
     "experience": [
@@ -64,7 +64,7 @@
     "skills": [
       {
         "title": "Languages & Frameworks",
-        "description": "Core technologies for web applications and backend services",
+        "description": "Core technologies for full-stack applications",
         "items": ["TypeScript", "JavaScript", "NestJS", "Next.js", "React", "Node.js", "PHP", "Laravel", "Inertia.js", "Hapi.js", "Python"]
       },
       {
@@ -79,7 +79,7 @@
       },
       {
         "title": "Architecture & Tools",
-        "description": "Version control, containerization, and backend API design",
+        "description": "Version control, containerization, and API design",
         "items": ["Git", "Docker", "RESTful API Design"]
       }
     ],
@@ -117,7 +117,7 @@
       {
         "number": "03",
         "title": "BookIt Event Ticketing Platform",
-        "type": "Project · Full-Stack Web Application",
+        "type": "Project · Full-Stack Application",
         "description": "Contributed to a full-stack event ticketing platform with customer and organizer flows: authentication, event discovery and search, event and ticket-type management, image upload, transactional ticket ordering, Midtrans payment integration, QR ticket generation and verification, and organizer reports.",
         "stack": ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Midtrans", "Docker"],
         "repoUrl": "https://github.com/Pramudito2004/BookIt",
@@ -177,8 +177,8 @@
       "availability": "Magang di G-TEKT sampai Maret 2027",
       "email": "mayyas.md4@gmail.com",
       "phone": "+62 821-3450-1114",
-      "focus": "Full-stack web, back-end, dan applied AI",
-      "summary": "Software Engineer lulusan Informatika yang membangun aplikasi web full-stack dengan NestJS, Next.js, dan PostgreSQL. Saat ini mengembangkan sistem internal di perusahaan manufaktur komponen otomotif, dengan pengalaman back-end sebelumnya menggunakan Laravel dan Node.js. Memiliki ketertarikan pada back-end engineering, cloud, serta AI.",
+      "focus": "Full-stack development, analisis data, dan applied AI",
+      "summary": "Software Engineer lulusan Informatika yang membangun aplikasi full-stack dengan NestJS, Next.js, dan PostgreSQL. Saat ini mengembangkan sistem internal di perusahaan manufaktur komponen otomotif, dengan pengalaman sebelumnya menggunakan Laravel dan Node.js. Memiliki ketertarikan pada analisis data, cloud, serta AI.",
       "aboutDetail": "Saya senang menerjemahkan kebutuhan yang jelas menjadi perangkat lunak yang dapat diandalkan. Pengalaman saya mencakup NestJS, Next.js, Laravel, Google Cloud, dan integrasi machine learning, dengan fokus praktis pada clean code, kolaborasi terstruktur, dan solusi yang mudah dipelihara."
     },
     "experience": [
@@ -225,7 +225,7 @@
     "skills": [
       {
         "title": "Bahasa & Framework",
-        "description": "Teknologi utama untuk aplikasi web dan layanan back-end",
+        "description": "Teknologi utama untuk aplikasi full-stack",
         "items": ["TypeScript", "JavaScript", "NestJS", "Next.js", "React", "Node.js", "PHP", "Laravel", "Inertia.js", "Hapi.js", "Python"]
       },
       {
@@ -240,7 +240,7 @@
       },
       {
         "title": "Arsitektur & Tools",
-        "description": "Version control, containerization, dan perancangan API back-end",
+        "description": "Version control, containerization, dan perancangan API",
         "items": ["Git", "Docker", "RESTful API Design"]
       }
     ],
@@ -278,7 +278,7 @@
       {
         "number": "03",
         "title": "BookIt Event Ticketing Platform",
-        "type": "Project · Aplikasi Web Full-Stack",
+        "type": "Project · Aplikasi Full-Stack",
         "description": "Berkontribusi pada platform ticketing event full-stack dengan alur customer dan organizer: autentikasi, pencarian event, pengelolaan event dan tipe tiket, unggah gambar, pemesanan tiket transaksional, integrasi pembayaran Midtrans, pembuatan dan verifikasi tiket QR, serta laporan organizer.",
         "stack": ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Midtrans", "Docker"],
         "repoUrl": "https://github.com/Pramudito2004/BookIt",

@@ -34,7 +34,7 @@ export function HeroSection() {
           <div className="terminal-lines" aria-hidden="true">
             <span className="code-line code-line-1"><b>const</b> daffa = {"{"}</span>
             <span className="code-line code-line-2 indent">role: <em>&quot;Software Engineer&quot;</em>,</span>
-            <span className="code-line code-line-3 indent">focus: <em>&quot;full-stack, backend, AI/ML&quot;</em>,</span>
+            <span className="code-line code-line-3 indent">focus: <em>&quot;full-stack, data, AI/ML&quot;</em>,</span>
             <span className="code-line code-line-4 indent">stack: <em>[&quot;NestJS&quot;, &quot;Next.js&quot;]</em>,</span>
             <span className="code-line code-line-5 indent">internAt: <em>&quot;G-TEKT&quot;</em>,</span>
             <span className="code-line code-line-6">{"}"}</span>

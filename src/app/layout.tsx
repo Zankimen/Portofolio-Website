@@ -25,11 +25,11 @@ export const metadata: Metadata = {
     template: "%s — Muhammad Daffa' Ayyasy",
   },
   description:
-    "Portfolio of Muhammad Daffa' Ayyasy, a Software Engineer building full-stack web applications with NestJS, Next.js, and PostgreSQL.",
+    "Portfolio of Muhammad Daffa' Ayyasy, a Software Engineer building full-stack applications with NestJS, Next.js, and PostgreSQL.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Muhammad Daffa' Ayyasy — Software Engineer",
-    description: "Experience, projects, and technical skills in full-stack web development, backend engineering, and applied AI/ML.",
+    description: "Experience, projects, and technical skills in full-stack development, data analysis, and applied AI/ML.",
     url: siteUrl,
     siteName: "Muhammad Daffa' Ayyasy",
     type: "website",

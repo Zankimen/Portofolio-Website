@@ -24,7 +24,7 @@ const id = {
   file: "daffa-ayyasy-cv-id.pdf",
   headings: ["Ringkasan", "Keahlian Teknis", "Pengalaman Kerja", "Proyek", "Pendidikan", "Sertifikasi"],
   summary:
-    "Software Engineer lulusan S1 Informatika yang membangun aplikasi web full-stack dengan NestJS, Next.js, dan PostgreSQL. Saat ini mengembangkan sistem internal di perusahaan manufaktur komponen otomotif, dari desain alur dan database sampai production. Berpengalaman juga dengan Laravel, Node.js, dan layanan cloud, serta tertarik pada back-end engineering dan AI.",
+    "Software Engineer lulusan S1 Informatika yang membangun aplikasi full-stack dengan NestJS, Next.js, dan PostgreSQL. Saat ini mengembangkan sistem internal di perusahaan manufaktur komponen otomotif, dari desain alur dan database sampai production. Berpengalaman juga dengan Laravel, Node.js, dan layanan cloud, serta tertarik pada analisis data dan AI.",
   skills: [
     ["Bahasa & Framework", "TypeScript, JavaScript, PHP, Python, NestJS, Next.js, React, Node.js, Laravel, Inertia.js, Hapi.js"],
     ["Database & Cloud", "PostgreSQL, MySQL, Prisma, Google Cloud Platform, Docker"],
@@ -78,7 +78,7 @@ const id = {
     },
     {
       title: "BookIt Event Ticketing Platform",
-      place: "Proyek · Aplikasi Web Full-Stack · Next.js, TypeScript, Prisma, PostgreSQL, Midtrans, Docker",
+      place: "Proyek · Aplikasi Full-Stack · Next.js, TypeScript, Prisma, PostgreSQL, Midtrans, Docker",
       points: [
         "Mengerjakan dashboard organizer, halaman laporan, navigasi, dan alur akun customer pada aplikasi Next.js.",
         "Bekerja pada route API autentikasi, event, order, dan verifikasi tiket, serta alur pembayaran Midtrans dan tiket QR.",
@@ -104,7 +104,7 @@ const en = {
   file: "daffa-ayyasy-cv-en.pdf",
   headings: ["Summary", "Technical Skills", "Work Experience", "Projects", "Education", "Certifications"],
   summary:
-    "Software Engineer and Informatics graduate building full-stack web applications with NestJS, Next.js, and PostgreSQL. Currently developing internal systems at an automotive parts manufacturer, from workflow and database design to production use. Also experienced with Laravel, Node.js, and cloud services, with a strong interest in backend engineering and AI.",
+    "Software Engineer and Informatics graduate building full-stack applications with NestJS, Next.js, and PostgreSQL. Currently developing internal systems at an automotive parts manufacturer, from workflow and database design to production use. Also experienced with Laravel, Node.js, and cloud services, with a strong interest in data analysis and AI.",
   skills: [
     ["Languages & Frameworks", id.skills[0][1]],
     ["Databases & Cloud", id.skills[1][1]],
@@ -158,7 +158,7 @@ const en = {
     },
     {
       title: "BookIt Event Ticketing Platform",
-      place: "University Project · Full-Stack Web Application · Next.js, TypeScript, Prisma, PostgreSQL, Midtrans, Docker",
+      place: "University Project · Full-Stack Application · Next.js, TypeScript, Prisma, PostgreSQL, Midtrans, Docker",
       points: [
         "Worked on the organizer dashboard, reporting page, navigation, and customer account flow of the Next.js application.",
         "Worked across API routes for authentication, events, orders, and ticket verification, plus Midtrans payment and QR ticket flows.",

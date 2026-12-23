@@ -8,7 +8,7 @@ export function ContactSection() {
       <h2 id="contact-heading" className="sr-only">Contact</h2>
       <div className="contact-copy">
         <p className="section-accent-label">Let&apos;s connect</p>
-        <p className="contact-intro">I&apos;m open to Software Engineer opportunities, especially full-stack web development with NestJS, Next.js, and PostgreSQL. Reach out if you would like to discuss a role or collaboration.</p>
+        <p className="contact-intro">I&apos;m open to Software Engineer opportunities, especially full-stack development with NestJS, Next.js, and PostgreSQL. Reach out if you would like to discuss a role or collaboration.</p>
         <div className="contact-detail"><Icon name="map" size={20} /><span>{profile.location}</span></div>
         <div className="contact-detail"><Icon name="mail" size={20} /><a href={"mailto:" + profile.email}>{profile.email}</a></div>
         <div className="contact-detail"><Icon name="phone" size={20} /><a href={profile.phoneHref}>{profile.phone}</a></div>
