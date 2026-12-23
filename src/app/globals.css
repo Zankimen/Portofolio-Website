@@ -1261,6 +1261,7 @@ ul {
 
 .skills-group-icon {
   display: grid;
+  flex: 0 0 56px;
   width: 56px;
   height: 56px;
   place-items: center;
