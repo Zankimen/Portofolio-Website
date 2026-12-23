@@ -2633,4 +2633,21 @@ ul {
   .terminal-cursor {
     animation: none;
   }
+
+  /* The reveal starts at opacity 0, so without it the code has to be shown outright. */
+  .code-line {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  /* The illustration is only an animation; give its column to the cards. */
+  .experience-section {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .experience-section .experience-art {
+    display: none;
+  }
 }
