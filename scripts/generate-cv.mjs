@@ -11,7 +11,7 @@ const outputDir = resolve(dirname(fileURLToPath(import.meta.url)), "../public/cv
 const contact = {
   name: "Muhammad Daffa' Ayyasy",
   role: "Software Engineer",
-  details: ["Jakarta, Indonesia", "+62 821-3450-1114", "mayyas.md4@gmail.com"],
+  details: ["Karawang, Indonesia", "+62 821-3450-1114", "mayyas.md4@gmail.com"],
   links: [
     ["daffaayyasy.online", "https://www.daffaayyasy.online/"],
     ["LinkedIn", "https://www.linkedin.com/in/muhammad-daffa-ayyasy-a72b86329/"],
@@ -42,7 +42,7 @@ const id = {
         "Merancang alur approval lima tahap untuk temuan audit dengan pengembalian per item, lalu mendampingi pengguna di lokasi selama lima hari audit internal.",
         "Memindahkan arsip audit lama ke sistem lewat skrip, setelah gladi rilis di salinan database production.",
         "Mengembangkan master data modul pengecekan kualitas sebelum pengiriman (belum rilis): backend, layar, dan impor Excel.",
-        "Menyelesaikan 60+ pull request yang di-merge dengan pengecekan standar coding dan unit test aturan bisnis, serta memperbaiki masalah production pada hari yang sama.",
+        "Memperbaiki masalah production pada hari yang sama, menulis unit test aturan bisnis, dan menyempurnakan modul lain, termasuk reset password oleh Admin dan navigasi bersama.",
       ],
     },
     {
@@ -122,7 +122,7 @@ const en = {
         "Designed a five-stage approval workflow for audit findings with per-item returns, then supported users on site during a five-day internal audit.",
         "Migrated historical audit archives into the system with scripts, after rehearsing the release on a copy of the production database.",
         "Developing master data for a pre-delivery quality inspection module (not yet released): backend, screens, and Excel import.",
-        "Delivered 60+ merged pull requests with coding-standard checks and business-rule unit tests, and fixed production issues on the same day.",
+        "Fixed production issues on the same day, wrote unit tests for business rules, and improved other modules, including password reset for administrators and shared navigation.",
       ],
     },
     {
