@@ -1063,7 +1063,8 @@ ul {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  margin: 22px 0 0 70px;
+  min-height: 44px;
+  margin: 10px 0 -10px 70px;
   border: 0;
   background: transparent;
   color: var(--accent-text);
@@ -1086,7 +1087,7 @@ ul {
   position: relative;
   z-index: 1;
   width: auto;
-  margin: 18px 0 0 70px;
+  margin: 20px 0 0 70px;
   padding-left: 22px;
   border-left: 3px solid rgba(94, 106, 210, 0.28);
 }
@@ -1753,18 +1754,25 @@ ul {
 
 .contact-detail {
   display: flex;
+  min-height: 44px;
   align-items: center;
   gap: 12px;
-  margin-top: 15px;
   color: var(--text-soft);
-  font-size: 0.85rem;
+  font-size: 0.875rem;
 }
 
 .contact-detail svg {
   color: var(--accent-text);
 }
 
+.contact-intro + .contact-detail {
+  margin-top: 10px;
+}
+
 .contact-detail a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   color: var(--text-soft);
   transition: color 200ms var(--ease);
 }
@@ -1774,7 +1782,7 @@ ul {
 }
 
 .contact-socials {
-  margin-top: 28px;
+  margin-top: 16px;
 }
 
 .contact-socials a {
@@ -1881,7 +1889,7 @@ ul {
   justify-content: space-between;
   width: min(calc(100% - 48px), var(--max-width));
   margin: 0 auto;
-  padding: 25px 0 105px;
+  padding: 14px 0 105px;
   font-size: 0.8rem;
 }
 
@@ -1892,8 +1900,21 @@ ul {
 .footer-inner > div {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 17px;
+  align-items: center;
+  gap: 0 17px;
   color: var(--text-muted);
+}
+
+.footer-inner a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+
+.footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 17px;
 }
 
 .footer-inner a:hover {
@@ -2118,7 +2139,7 @@ ul {
   }
 
   .details-toggle {
-    margin-top: 18px;
+    margin-top: 6px;
   }
 
   .resume-card-details {
@@ -2200,13 +2221,18 @@ ul {
     padding: 16px;
   }
 
+  .footer-separator {
+    display: none;
+  }
+
   .footer-inner {
     display: block;
+    padding-top: 22px;
     padding-bottom: 92px;
   }
 
   .footer-inner > div {
-    margin-top: 16px;
+    margin-top: 8px;
   }
 }
 

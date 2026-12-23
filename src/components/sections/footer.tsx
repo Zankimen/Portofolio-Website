@@ -8,14 +8,14 @@ export function Footer() {
         <div>
           <a href={profile.resumeUrl} target="_blank" rel="noreferrer">CV English</a>
           <a href={profile.resumeIdUrl} target="_blank" rel="noreferrer" hrefLang="id">CV Indonesia</a>
-          <span>|</span>
+          <span className="footer-separator">|</span>
           {socialLinks.map((social, index) => (
-            <span key={social.label}>
-              {index > 0 && <span> · </span>}
+            <span className="footer-social" key={social.label}>
+              {index > 0 && <span className="footer-separator">·</span>}
               <a href={social.href} target="_blank" rel="noreferrer">{social.label}</a>
             </span>
           ))}
-          <span>|</span>
+          <span className="footer-separator">|</span>
           <a href="#home">Back to top</a>
         </div>
       </div>
