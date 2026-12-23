@@ -2103,8 +2103,7 @@ ul {
     min-height: 0;
   }
 
-  .experience-cards,
-  .education-cards {
+  .experience-cards {
     order: 2;
   }
 
