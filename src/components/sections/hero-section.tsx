@@ -20,11 +20,8 @@ export function HeroSection() {
           ))}
         </div>
         <div className="hero-actions">
-          <a className="download-button resume-button" href={profile.resumeUrl} target="_blank" rel="noreferrer">
+          <a className="download-button resume-button" href={profile.resumeIdUrl} target="_blank" rel="noreferrer" hrefLang="id">
             Get CV <Icon name="download" size={17} />
-          </a>
-          <a className="download-button" href={profile.resumeIdUrl} target="_blank" rel="noreferrer" hrefLang="id">
-            CV Indonesia <Icon name="download" size={17} />
           </a>
         </div>
       </div>
