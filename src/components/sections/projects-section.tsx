@@ -1,12 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
-import { InternalAuditVisual, TemanKlinikVisual } from "@/components/project-visuals";
+import { AuditStandardsVisual } from "@/components/project-visuals";
 import { projects, type Project } from "@/content/portfolio";
 
 function ProjectPreview({ project }: { project: Project }) {
-  if (project.previewVisual === "internal-audit") return <InternalAuditVisual />;
-  if (project.previewVisual === "teman-klinik") return <TemanKlinikVisual />;
+  if (project.previewVisual === "audit-standards") return <AuditStandardsVisual />;
 
   if (project.previewImage) {
     return <Image src={project.previewImage} alt={project.title + " preview"} fill sizes="(max-width: 680px) 100vw, 50vw" className="project-preview-image" />;

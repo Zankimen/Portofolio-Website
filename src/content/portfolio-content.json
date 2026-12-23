@@ -31,7 +31,7 @@
         "details": [
           "Built the Internal Audit module with my supervisor using NestJS, Next.js, Prisma, and PostgreSQL, from workflow and database design to production, replacing Excel- and paper-based audits.",
           "Designed a multi-stage approval workflow for audit findings and supported users on site during a live five-day internal audit.",
-          "Delivered 60+ merged pull requests, checking each one against written coding standards."
+          "Fixed production issues on the day they were reported and improved other modules, including password reset for administrators and shared navigation."
         ]
       },
       {
@@ -91,7 +91,7 @@
         "description": "Contributed to a full-stack module that manages internal audits for IATF 16949, ISO 14001, and ISO 45001: audit planning, clause-based checklists with evidence, findings raised from audit results, multi-stage approval with per-item returns, email reminders, and Excel reports. It replaced a process run on Excel, paper, and manual signatures.",
         "stack": ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "Zod"],
         "caseStudyUrl": "/projects/internal-audit",
-        "previewVisual": "internal-audit",
+        "previewVisual": "audit-standards",
         "details": [
           "Designed the business workflow and database with my supervisor and the audit team, then built the planning, checklist, approval, and summary features.",
           "Migrated historical audit archives into the system after rehearsing the release on a copy of the production database.",
@@ -134,7 +134,7 @@
         "description": "Enhanced a Flask medicine-recommendation application backed by Apache Jena Fuseki and SPARQL. The system matches symptoms to medicines, filters recommendations by patient conditions and allergies, offers herbal alternatives, and warns users about high-urgency symptoms through an ontology-based knowledge graph.",
         "stack": ["Python", "Flask", "SPARQL", "Apache Jena Fuseki", "RDF / OWL"],
         "repoUrl": "https://github.com/Pramudito2004/Semantic-Web-Project",
-        "previewVisual": "teman-klinik",
+        "previewImage": "/images/teman-klinik-form.png",
         "details": [
           "Refined the Flask interface and input flow for selecting symptoms, patient conditions, and active-ingredient allergies.",
           "Updated the RDF/OWL knowledge graph data and ontology relationships used by the medicine-recommendation queries.",
@@ -191,7 +191,7 @@
         "details": [
           "Membangun modul Internal Audit bersama atasan dengan NestJS, Next.js, Prisma, dan PostgreSQL, dari desain alur dan database sampai production, menggantikan audit berbasis Excel dan kertas.",
           "Merancang alur approval bertahap untuk temuan audit dan mendampingi pengguna di lokasi selama lima hari audit internal.",
-          "Menyelesaikan 60+ pull request yang di-merge, masing-masing dicek terhadap standar coding tertulis."
+          "Memperbaiki masalah production pada hari masalah itu dilaporkan dan menyempurnakan modul lain, termasuk reset password oleh Admin dan navigasi bersama."
         ]
       },
       {
@@ -251,7 +251,7 @@
         "description": "Berkontribusi pada modul full-stack untuk mengelola audit internal IATF 16949, ISO 14001, dan ISO 45001: perencanaan audit, checklist per klausul beserta bukti, temuan dari hasil audit, approval bertahap dengan pengembalian per item, pengingat email, dan laporan Excel. Modul ini menggantikan proses berbasis Excel, kertas, dan tanda tangan manual.",
         "stack": ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "Zod"],
         "caseStudyUrl": "/projects/internal-audit",
-        "previewVisual": "internal-audit",
+        "previewVisual": "audit-standards",
         "details": [
           "Merancang alur bisnis dan database bersama atasan dan tim audit, lalu membangun fitur perencanaan, checklist, approval, dan ringkasan.",
           "Memindahkan arsip audit lama ke sistem setelah gladi rilis di salinan database production.",
@@ -294,7 +294,7 @@
         "description": "Mengembangkan dan menyempurnakan aplikasi rekomendasi obat berbasis Flask dengan Apache Jena Fuseki dan SPARQL. Sistem mencocokkan gejala dengan obat, menyaring rekomendasi berdasarkan kondisi pasien dan alergi, menawarkan alternatif herbal, serta memberikan peringatan untuk gejala dengan tingkat urgensi tinggi melalui knowledge graph berbasis ontologi.",
         "stack": ["Python", "Flask", "SPARQL", "Apache Jena Fuseki", "RDF / OWL"],
         "repoUrl": "https://github.com/Pramudito2004/Semantic-Web-Project",
-        "previewVisual": "teman-klinik",
+        "previewImage": "/images/teman-klinik-form.png",
         "details": [
           "Menyempurnakan antarmuka Flask dan alur input untuk memilih gejala, kondisi pasien, serta alergi bahan aktif.",
           "Memperbarui data knowledge graph RDF/OWL dan relasi ontologi yang digunakan oleh query rekomendasi obat.",

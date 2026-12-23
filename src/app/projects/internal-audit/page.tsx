@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Icon } from "@/components/icons";
-import { InternalAuditVisual } from "@/components/project-visuals";
+import { AuditStandardsVisual } from "@/components/project-visuals";
 import { Footer } from "@/components/sections/footer";
 import { caseStudy } from "@/content/internal-audit-case-study";
 import { profile } from "@/content/portfolio";
@@ -42,8 +42,8 @@ export default function InternalAuditCaseStudy() {
         </header>
 
         <figure className="case-figure">
-          <InternalAuditVisual />
-          <figcaption>A finding on its way through approval. This is an illustration with sample data, because the real screens belong to a private system.</figcaption>
+          <AuditStandardsVisual />
+          <figcaption>The three standards audited through the module. Its real screens belong to a private system, so they are not shown here.</figcaption>
         </figure>
 
         <section className="case-section" aria-labelledby="problem">

@@ -2230,177 +2230,60 @@ ul {
   }
 }
 
-/* Illustrated previews (components/project-visuals.tsx). */
-.visual {
+/* Standards covered by the Internal Audit project (components/project-visuals.tsx). */
+.visual-standards {
   position: relative;
   z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
   width: 100%;
-  color: var(--foreground);
-  font-size: 0.8rem;
+  padding: 42px 20px 20px;
 }
 
-.visual-audit {
-  display: grid;
-  gap: 12px;
-  max-width: 500px;
-  padding: 38px 22px 18px;
-}
-
-.visual-head,
-.visual-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-}
-
-.visual-head strong {
-  font-size: 0.875rem;
-  font-weight: 600;
-}
-
-.visual-badge,
-.visual-status {
-  padding: 1px 9px;
-  border: 1px solid currentColor;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  white-space: nowrap;
-}
-
-.visual-badge {
-  color: #f5c451;
-}
-
-.visual-rows {
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-}
-
-.visual-row {
-  padding: 5px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  color: var(--text-soft);
-}
-
-.visual .is-ok { --tone: #5fd39a; }
-.visual .is-warn { --tone: #f5c451; }
-.visual .is-bad { --tone: #ff8a8a; }
-.visual .is-info { --tone: var(--accent-text); }
-.visual .is-muted { --tone: rgba(255, 255, 255, 0.28); }
-
-.visual-status {
-  border-color: transparent;
-  padding-right: 0;
-  color: var(--tone);
-}
-
-.visual-stages {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-}
-
-.visual-stage {
-  position: relative;
+.visual-standard {
   display: grid;
   justify-items: center;
-  align-content: start;
-  gap: 5px;
-  color: var(--text-muted);
-  font-size: 0.75rem;
-  line-height: 1.2;
+  align-content: center;
+  min-height: 164px;
+  padding: 14px 6px;
+  border: 1px solid color-mix(in srgb, var(--tone) 45%, transparent);
+  border-radius: 12px;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--tone) 16%, transparent), color-mix(in srgb, var(--tone) 4%, transparent));
   text-align: center;
 }
 
-.visual-stage:not(:first-child)::before {
-  position: absolute;
-  top: 9px;
-  right: calc(50% + 14px);
-  width: calc(100% - 28px);
-  height: 2px;
-  background: rgba(255, 255, 255, 0.16);
-  content: "";
+.visual-standard.is-quality { --tone: #8C95EC; }
+.visual-standard.is-environment { --tone: #5fd39a; }
+.visual-standard.is-safety { --tone: #f5c451; }
+
+.visual-standard svg {
+  width: 38px;
+  height: 38px;
+  margin-bottom: 8px;
+  color: var(--tone);
 }
 
-.visual-stage.is-done::before,
-.visual-stage.is-current::before {
-  background: var(--accent) !important;
-}
-
-.visual-stage i {
-  display: grid;
-  width: 20px;
-  height: 20px;
-  place-items: center;
-  border: 2px solid rgba(255, 255, 255, 0.22);
-  border-radius: 50%;
-  color: #fff;
-  font-size: 0.75rem;
-  font-style: normal;
-  line-height: 1;
-}
-
-.visual-stage.is-done i {
-  border-color: var(--accent);
-  background: var(--accent);
-}
-
-.visual-stage.is-current {
-  color: var(--foreground);
-}
-
-.visual-stage.is-current i {
-  border-color: var(--accent-text);
-  box-shadow: 0 0 0 4px rgba(94, 106, 210, 0.28);
-}
-
-.visual-graph {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(36px, 0.55fr) minmax(0, 1fr);
-  max-width: 480px;
-  height: 208px;
-  padding: 34px 18px 10px;
-}
-
-.visual-graph-column {
-  display: grid;
-  grid-template-rows: repeat(3, minmax(0, 1fr));
-  align-items: center;
-}
-
-.visual-node {
-  padding: 5px 11px;
-  border: 1px solid var(--tone, rgba(255, 255, 255, 0.2));
-  border-radius: 9px;
-  background: rgba(255, 255, 255, 0.04);
-  line-height: 1.3;
-}
-
-.visual-node small {
-  display: block;
-  color: var(--tone, var(--text-muted));
-  font-size: 0.75rem;
-}
-
-.visual-node strong {
-  display: block;
+.visual-standard span {
+  color: var(--tone);
   font-size: 0.8rem;
   font-weight: 600;
+  letter-spacing: 0.08em;
 }
 
-.visual-graph-edges {
-  width: 100%;
-  height: 100%;
-  overflow: visible;
+.visual-standard strong {
+  color: var(--foreground);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
 }
 
-.visual-graph-edges path {
-  fill: none;
-  stroke: var(--tone);
-  stroke-width: 1.6;
-}
-
-.visual-graph-edges .is-bad {
-  stroke-dasharray: 5 4;
+.visual-standard small {
+  margin-top: 4px;
+  color: var(--text-soft);
+  font-size: 0.75rem;
+  line-height: 1.3;
 }
 
 /* Case study page. */
@@ -2478,28 +2361,26 @@ ul {
   margin: 56px 0 0;
 }
 
-.case-figure .visual-audit {
-  max-width: none;
-  padding: 26px clamp(20px, 5vw, 56px) 30px;
-  border: 1px solid rgba(94, 106, 210, 0.32);
-  border-radius: 16px;
-  background: linear-gradient(160deg, rgba(94, 106, 210, 0.12), rgba(10, 10, 12, 0.9) 55%);
-  font-size: 0.95rem;
-  gap: 20px;
+.case-figure .visual-standards {
+  gap: clamp(10px, 2vw, 20px);
+  padding: 0;
 }
 
-.case-figure .visual-head strong {
-  font-size: 1.05rem;
+.case-figure .visual-standard {
+  min-height: 210px;
 }
 
-.case-figure .visual-row {
-  padding: 10px 0;
+.case-figure .visual-standard svg {
+  width: 48px;
+  height: 48px;
 }
 
-.case-figure .visual-badge,
-.case-figure .visual-status,
-.case-figure .visual-stage {
-  font-size: 0.84rem;
+.case-figure .visual-standard strong {
+  font-size: clamp(1.4rem, 4vw, 2.1rem);
+}
+
+.case-figure .visual-standard small {
+  font-size: clamp(0.75rem, 1.6vw, 0.93rem);
 }
 
 .case-figure figcaption {
@@ -2642,13 +2523,18 @@ ul {
 }
 
 @media (max-width: 680px) {
-  .visual-audit {
-    padding-inline: 16px;
+  .visual-standards {
+    gap: 8px;
+    padding: 42px 12px 16px;
   }
 
-  .visual-graph {
-    height: 252px;
-    padding: 34px 12px 14px;
+  /* Two lines for every label, so the three tiles stay level. */
+  .visual-standard small {
+    min-height: 2.6em;
+  }
+
+  .case-figure .visual-standard {
+    min-height: 164px;
   }
 
   .case-study {
