@@ -53,6 +53,8 @@ export type Project = {
   details: string[];
   previewImage?: string;
   previewStyle?: "logo";
+  previewVisual?: "internal-audit" | "teman-klinik";
+  caseStudyUrl?: string;
 };
 
 export type ResumeEntry = {
