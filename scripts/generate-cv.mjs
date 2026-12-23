@@ -42,7 +42,7 @@ const id = {
         "Merancang alur approval lima tahap untuk temuan audit dengan pengembalian per item, lalu mendampingi pengguna di lokasi selama lima hari audit internal.",
         "Memindahkan arsip audit lama ke sistem lewat skrip, setelah gladi rilis di salinan database production.",
         "Mengembangkan master data modul pengecekan kualitas sebelum pengiriman (belum rilis): backend, layar, dan impor Excel.",
-        "Memperbaiki masalah production pada hari yang sama, menulis unit test aturan bisnis, dan menyempurnakan modul lain, termasuk reset password oleh Admin dan navigasi bersama.",
+        "Memperbaiki masalah production pada hari yang sama, menulis unit test aturan bisnis, dan menyempurnakan modul lain di platform yang sama.",
       ],
     },
     {
@@ -122,7 +122,7 @@ const en = {
         "Designed a five-stage approval workflow for audit findings with per-item returns, then supported users on site during a five-day internal audit.",
         "Migrated historical audit archives into the system with scripts, after rehearsing the release on a copy of the production database.",
         "Developing master data for a pre-delivery quality inspection module (not yet released): backend, screens, and Excel import.",
-        "Fixed production issues on the same day, wrote unit tests for business rules, and improved other modules, including password reset for administrators and shared navigation.",
+        "Fixed production issues on the same day, wrote unit tests for business rules, and improved other modules on the platform.",
       ],
     },
     {

@@ -31,7 +31,7 @@
         "details": [
           "Built the Internal Audit module with my supervisor using NestJS, Next.js, Prisma, and PostgreSQL, from workflow and database design to production, replacing Excel- and paper-based audits.",
           "Designed a multi-stage approval workflow for audit findings and supported users on site during a live five-day internal audit.",
-          "Fixed production issues on the day they were reported and improved other modules, including password reset for administrators and shared navigation."
+          "Fixed production issues on the day they were reported and improved other modules on the platform."
         ]
       },
       {
@@ -191,7 +191,7 @@
         "details": [
           "Membangun modul Internal Audit bersama atasan dengan NestJS, Next.js, Prisma, dan PostgreSQL, dari desain alur dan database sampai production, menggantikan audit berbasis Excel dan kertas.",
           "Merancang alur approval bertahap untuk temuan audit dan mendampingi pengguna di lokasi selama lima hari audit internal.",
-          "Memperbaiki masalah production pada hari masalah itu dilaporkan dan menyempurnakan modul lain, termasuk reset password oleh Admin dan navigasi bersama."
+          "Memperbaiki masalah production pada hari masalah itu dilaporkan dan menyempurnakan modul lain di platform yang sama."
         ]
       },
       {
