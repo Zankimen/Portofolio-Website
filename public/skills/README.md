@@ -7,5 +7,7 @@ collection is released under CC0; the names and marks remain trademarks of
 their respective owners.
 
 Source snapshot: `cdn.simpleicons.org`, retrieved September 2026
-(TypeScript, NestJS, Next.js, and Prisma: December 2026; the Next.js and Prisma
-marks use a white fill for contrast on the dark background).
+(TypeScript, NestJS, Next.js, Prisma, Python, and Hugging Face: December 2026).
+The Next.js and Prisma marks use a white fill, and the grey parts of the Hapi.js
+logo are lightened, for contrast on the dark background. The Python mark is
+split into its blue and yellow halves.

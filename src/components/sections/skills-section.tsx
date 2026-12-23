@@ -26,6 +26,8 @@ const brandLogoBySkill: Record<string, string> = {
   "TensorFlow.js": "tensorflow",
   Optuna: "optuna",
   Git: "git",
+  Python: "python",
+  Transformers: "hugging-face",
 };
 
 const fallbackIconBySkill: Record<string, "code" | "layers" | "server"> = {
