@@ -32,7 +32,7 @@ Hal yang perlu diingat:
 - Website menampilkan bagian `en` dari `portfolio-content.json`. Bagian `id` belum ditampilkan, tetapi ikut diperbarui supaya isinya tetap sama.
 - Isi CV terpisah dari isi website. Kalau pengalaman berubah, ubah keduanya.
 - Logo pengalaman diatur lewat `logo` di tiap entri.
-- Gambar kartu proyek diatur lewat `previewImage` (berkas di `public/images`) atau `previewVisual` (ilustrasi di `src/components/project-visuals.tsx`).
+- Gambar kartu proyek diatur lewat `previewImage` (berkas di `public/images`). Tambahkan `"previewStyle": "logo"` kalau gambarnya logo.
 - Tombol di kartu proyek muncul kalau `repoUrl` atau `caseStudyUrl` diisi.
 - Skill baru memakai ikon umum sampai logonya ditambahkan ke `public/skills` dan didaftarkan di `src/components/sections/skills-section.tsx`.
 

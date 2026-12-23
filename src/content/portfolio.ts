@@ -53,7 +53,6 @@ export type Project = {
   details: string[];
   previewImage?: string;
   previewStyle?: "logo";
-  previewVisual?: "audit-standards";
   caseStudyUrl?: string;
 };
 

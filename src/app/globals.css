@@ -2236,16 +2236,15 @@ ul {
   z-index: 1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  gap: clamp(10px, 2vw, 20px);
   width: 100%;
-  padding: 42px 20px 20px;
 }
 
 .visual-standard {
   display: grid;
   justify-items: center;
   align-content: center;
-  min-height: 164px;
+  min-height: 210px;
   padding: 14px 6px;
   border: 1px solid color-mix(in srgb, var(--tone) 45%, transparent);
   border-radius: 12px;
@@ -2258,8 +2257,8 @@ ul {
 .visual-standard.is-safety { --tone: #f5c451; }
 
 .visual-standard svg {
-  width: 38px;
-  height: 38px;
+  width: 48px;
+  height: 48px;
   margin-bottom: 8px;
   color: var(--tone);
 }
@@ -2273,7 +2272,7 @@ ul {
 
 .visual-standard strong {
   color: var(--foreground);
-  font-size: 1.5rem;
+  font-size: clamp(1.4rem, 4vw, 2.1rem);
   font-weight: 700;
   letter-spacing: -0.01em;
   line-height: 1.2;
@@ -2282,7 +2281,7 @@ ul {
 .visual-standard small {
   margin-top: 4px;
   color: var(--text-soft);
-  font-size: 0.75rem;
+  font-size: clamp(0.75rem, 1.6vw, 0.93rem);
   line-height: 1.3;
 }
 
@@ -2359,28 +2358,6 @@ ul {
 
 .case-figure {
   margin: 56px 0 0;
-}
-
-.case-figure .visual-standards {
-  gap: clamp(10px, 2vw, 20px);
-  padding: 0;
-}
-
-.case-figure .visual-standard {
-  min-height: 210px;
-}
-
-.case-figure .visual-standard svg {
-  width: 48px;
-  height: 48px;
-}
-
-.case-figure .visual-standard strong {
-  font-size: clamp(1.4rem, 4vw, 2.1rem);
-}
-
-.case-figure .visual-standard small {
-  font-size: clamp(0.75rem, 1.6vw, 0.93rem);
 }
 
 .case-figure figcaption {
@@ -2523,17 +2500,12 @@ ul {
 }
 
 @media (max-width: 680px) {
-  .visual-standards {
-    gap: 8px;
-    padding: 42px 12px 16px;
-  }
-
   /* Two lines for every label, so the three tiles stay level. */
   .visual-standard small {
     min-height: 2.6em;
   }
 
-  .case-figure .visual-standard {
+  .visual-standard {
     min-height: 164px;
   }
 

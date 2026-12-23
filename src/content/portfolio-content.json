@@ -91,7 +91,8 @@
         "description": "Contributed to a full-stack module that manages internal audits for IATF 16949, ISO 14001, and ISO 45001: audit planning, clause-based checklists with evidence, findings raised from audit results, multi-stage approval with per-item returns, email reminders, and Excel reports. It replaced a process run on Excel, paper, and manual signatures.",
         "stack": ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "Zod"],
         "caseStudyUrl": "/projects/internal-audit",
-        "previewVisual": "audit-standards",
+        "previewImage": "/images/gtekt-logo-wide.png",
+        "previewStyle": "logo",
         "details": [
           "Designed the business workflow and database with my supervisor and the audit team, then built the planning, checklist, approval, and summary features.",
           "Migrated historical audit archives into the system after rehearsing the release on a copy of the production database.",
@@ -251,7 +252,8 @@
         "description": "Berkontribusi pada modul full-stack untuk mengelola audit internal IATF 16949, ISO 14001, dan ISO 45001: perencanaan audit, checklist per klausul beserta bukti, temuan dari hasil audit, approval bertahap dengan pengembalian per item, pengingat email, dan laporan Excel. Modul ini menggantikan proses berbasis Excel, kertas, dan tanda tangan manual.",
         "stack": ["NestJS", "Next.js", "TypeScript", "Prisma", "PostgreSQL", "Zod"],
         "caseStudyUrl": "/projects/internal-audit",
-        "previewVisual": "audit-standards",
+        "previewImage": "/images/gtekt-logo-wide.png",
+        "previewStyle": "logo",
         "details": [
           "Merancang alur bisnis dan database bersama atasan dan tim audit, lalu membangun fitur perencanaan, checklist, approval, dan ringkasan.",
           "Memindahkan arsip audit lama ke sistem setelah gladi rilis di salinan database production.",
